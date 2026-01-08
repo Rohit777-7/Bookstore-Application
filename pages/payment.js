@@ -8,7 +8,7 @@ import CheckoutProgress from '../components/CheckoutProgress';
 import { Store } from '../utils/Store';
 
 const Payment = () => {
-	const paymentMethods = ['PayPal', 'Stripe', 'CashOnDelivery'];
+	const paymentMethods = ['Stripe', 'CashOnDelivery'];
 	const [selectedPaymentMethod, setSelectedPaymentMethod] = useState('');
 
 	const { state, dispatch } = useContext(Store);
